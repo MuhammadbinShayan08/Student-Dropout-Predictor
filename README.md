@@ -30,7 +30,7 @@ A semester project for **Introduction to Data Science** at **FAST-NUCES Karachi*
 
 | | |
 |---|---|
-| 👤 **Team** | Muhammad Bin Shayan (25K-2519) and Arqam Shariq (25K-2542) |
+| 👤 **Team** | Muhammad Bin Shayan (25K-2519) and Muhammad Arqam  (25K-2542) |
 | 🎯 **Task** | Binary classification: Dropout vs Non-Dropout (Non-Dropout = Enrolled + Graduate) |
 | 📊 **Data** | 4,424 real students, 16 input features (3 engineered) |
 | 🤖 **Models** | Decision Tree, Random Forest, SVM, AdaBoost |
